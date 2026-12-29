@@ -1,4 +1,4 @@
- Hi, I'm Rana-Kujak 👋
+ Hi, I'm Rana Kujak 👋
 
 I'm a Full-Stack Developer based in Riyadh, Saudi Arabia. I build practical web and mobile applications using C#, ASP.NET Core, SQL Server, and Flutter.
 
